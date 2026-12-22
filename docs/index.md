@@ -64,6 +64,10 @@ While AI itself is paradoxical ... (GEB stuff), Gedol theorem
 # Publications
 
 ## 2026
+- Jianguo Pan, Yuchen Wan, Zhengyang Dong, Zihao Lian, Zijun Wang, Peichi Zhou, and Yuan Yang. Tri-perspective hypergraph programming knowledge tracing. In Pacific Rim International Conference on Artificial Intelligence, 2026
+
+- Peichi Zhou, Huachao Yang, Jianguo Pan, Haokui Zhang, Chen Li, and Yuan Yang. Prior-guided unified terrain gap filling: A hybrid diffusion framework with differentiable topographic constraints. IEEE Transactions on Geoscience and Remote Sensing, 2026 
+
 - Jianguo Pan, Huachao Yang, Yufei Shen, Peichi Zhou, **Yuan Yang**, and Chen Li. Terrain gap filling from single-view satellite imagery based on prior geographical knowledge constraints. In Computer Graphics International, 2026.
 
 - Jianguo Pan, Yewei Zhou, Yuchen Wan, Zihao Lian, Shunye Wang, Jiawen Gu, Peichi Zhou, and **Yuan Yang**. From errors to insights: Bi-level modeling of programming learning dynamics. In The IEEE International Conference on Multimedia & Expo, 2026.
